@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:34:55.692Z",
+  "updatedAt": "2026-11-29T03:42:36.216Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -139,9 +139,18 @@
     "YANQf3ww",
     "-7ArPopr",
     "6g1LJIJC",
-    "dINhql-A"
+    "dINhql-A",
+    "J0JFq9e8"
   ],
   "recentSongs": [
+    {
+      "id": "J0JFq9e8",
+      "name": "Love Story (Taylor’s Version)",
+      "artist": "Taylor Swift",
+      "selectedAt": "2026-11-29T03:42:36.216Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "dINhql-A",
       "name": "Daddy Cool - KING Version (From \"KING\")",
