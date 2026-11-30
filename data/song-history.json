@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:38:19.857Z",
+  "updatedAt": "2026-11-30T03:42:51.318Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -141,9 +141,18 @@
     "6g1LJIJC",
     "dINhql-A",
     "J0JFq9e8",
-    "ofkIhrUs"
+    "ofkIhrUs",
+    "8v3hrNHV"
   ],
   "recentSongs": [
+    {
+      "id": "8v3hrNHV",
+      "name": "Luxury",
+      "artist": "Cheema Y, Gur Sidhu",
+      "selectedAt": "2026-11-30T03:42:51.318Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "ofkIhrUs",
       "name": "Ala Bolelo",
