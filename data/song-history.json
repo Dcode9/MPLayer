@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:42:51.318Z",
+  "updatedAt": "2026-12-01T03:42:12.491Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -142,9 +142,18 @@
     "dINhql-A",
     "J0JFq9e8",
     "ofkIhrUs",
-    "8v3hrNHV"
+    "8v3hrNHV",
+    "GrP1yURV"
   ],
   "recentSongs": [
+    {
+      "id": "GrP1yURV",
+      "name": "SWIM",
+      "artist": "BTS",
+      "selectedAt": "2026-12-01T03:42:12.491Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "8v3hrNHV",
       "name": "Luxury",
