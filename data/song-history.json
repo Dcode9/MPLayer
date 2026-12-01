@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:42:12.491Z",
+  "updatedAt": "2026-12-01T15:53:40.643Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -143,9 +143,18 @@
     "J0JFq9e8",
     "ofkIhrUs",
     "8v3hrNHV",
-    "GrP1yURV"
+    "GrP1yURV",
+    "voBxdpLJ"
   ],
   "recentSongs": [
+    {
+      "id": "voBxdpLJ",
+      "name": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Shahzad Ali, Subhadeep Das Chowdhury, Armaan Khan, Irshad Kamil, Roshan, Sahir Ludhianvi",
+      "selectedAt": "2026-12-01T15:53:40.643Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "GrP1yURV",
       "name": "SWIM",
