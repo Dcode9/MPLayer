@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:46:12.499Z",
+  "updatedAt": "2026-12-02T15:45:05.642Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -145,9 +145,18 @@
     "8v3hrNHV",
     "GrP1yURV",
     "voBxdpLJ",
-    "U2J3f8O9"
+    "U2J3f8O9",
+    "AIZqtquM"
   ],
   "recentSongs": [
+    {
+      "id": "AIZqtquM",
+      "name": "Cheap Thrills",
+      "artist": "Sia",
+      "selectedAt": "2026-12-02T15:45:05.642Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "U2J3f8O9",
       "name": "Unstoppable",
