@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:42:38.457Z",
+  "updatedAt": "2026-12-03T16:24:23.597Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -147,9 +147,18 @@
     "voBxdpLJ",
     "U2J3f8O9",
     "AIZqtquM",
-    "n3D96OBP"
+    "n3D96OBP",
+    "AJCT2nvT"
   ],
   "recentSongs": [
+    {
+      "id": "AJCT2nvT",
+      "name": "Bairan",
+      "artist": "Banjaare",
+      "selectedAt": "2026-12-03T16:24:23.597Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "n3D96OBP",
       "name": "As It Was",
