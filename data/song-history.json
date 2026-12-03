@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:45:05.642Z",
+  "updatedAt": "2026-12-03T03:42:38.457Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -146,9 +146,18 @@
     "GrP1yURV",
     "voBxdpLJ",
     "U2J3f8O9",
-    "AIZqtquM"
+    "AIZqtquM",
+    "n3D96OBP"
   ],
   "recentSongs": [
+    {
+      "id": "n3D96OBP",
+      "name": "As It Was",
+      "artist": "Harry Styles",
+      "selectedAt": "2026-12-03T03:42:38.457Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "AIZqtquM",
       "name": "Cheap Thrills",
