@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:24:23.597Z",
+  "updatedAt": "2026-12-04T03:42:20.301Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -148,9 +148,18 @@
     "U2J3f8O9",
     "AIZqtquM",
     "n3D96OBP",
-    "AJCT2nvT"
+    "AJCT2nvT",
+    "c-6-mB8N"
   ],
   "recentSongs": [
+    {
+      "id": "c-6-mB8N",
+      "name": "Flowers",
+      "artist": "Miley Cyrus",
+      "selectedAt": "2026-12-04T03:42:20.301Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "AJCT2nvT",
       "name": "Bairan",
