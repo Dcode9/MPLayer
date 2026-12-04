@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:42:20.301Z",
+  "updatedAt": "2026-12-04T16:14:36.081Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -149,9 +149,18 @@
     "AIZqtquM",
     "n3D96OBP",
     "AJCT2nvT",
-    "c-6-mB8N"
+    "c-6-mB8N",
+    "hGpgX4cE"
   ],
   "recentSongs": [
+    {
+      "id": "hGpgX4cE",
+      "name": "MILLION DOLLAR BABY",
+      "artist": "Tommy Richman",
+      "selectedAt": "2026-12-04T16:14:36.081Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "c-6-mB8N",
       "name": "Flowers",
