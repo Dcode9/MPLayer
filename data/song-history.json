@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:42:06.948Z",
+  "updatedAt": "2026-12-05T15:35:21.724Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -151,9 +151,18 @@
     "AJCT2nvT",
     "c-6-mB8N",
     "hGpgX4cE",
-    "B6d7Dnf9"
+    "B6d7Dnf9",
+    "ZnW6lDl_"
   ],
   "recentSongs": [
+    {
+      "id": "ZnW6lDl_",
+      "name": "Butter",
+      "artist": "BTS",
+      "selectedAt": "2026-12-05T15:35:21.724Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "B6d7Dnf9",
       "name": "KALYANI (Remix)",
