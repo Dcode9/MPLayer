@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:35:21.724Z",
+  "updatedAt": "2026-12-06T03:42:21.992Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -152,9 +152,18 @@
     "c-6-mB8N",
     "hGpgX4cE",
     "B6d7Dnf9",
-    "ZnW6lDl_"
+    "ZnW6lDl_",
+    "QbnFCsec"
   ],
   "recentSongs": [
+    {
+      "id": "QbnFCsec",
+      "name": "Finding Her",
+      "artist": "Kushagra, Saaheal",
+      "selectedAt": "2026-12-06T03:42:21.992Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "ZnW6lDl_",
       "name": "Butter",
