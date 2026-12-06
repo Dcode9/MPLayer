@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:42:21.992Z",
+  "updatedAt": "2026-12-06T15:36:49.788Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -153,9 +153,18 @@
     "hGpgX4cE",
     "B6d7Dnf9",
     "ZnW6lDl_",
-    "QbnFCsec"
+    "QbnFCsec",
+    "KPUyEuLS"
   ],
   "recentSongs": [
+    {
+      "id": "KPUyEuLS",
+      "name": "Shararat",
+      "artist": "Jasmine Sandlas, Madhubanti Bagchi, Shashwat Sachdev",
+      "selectedAt": "2026-12-06T15:36:49.788Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "QbnFCsec",
       "name": "Finding Her",
