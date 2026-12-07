@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:36:49.788Z",
+  "updatedAt": "2026-12-07T03:42:51.196Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -154,9 +154,18 @@
     "B6d7Dnf9",
     "ZnW6lDl_",
     "QbnFCsec",
-    "KPUyEuLS"
+    "KPUyEuLS",
+    "JdJ_osp0"
   ],
   "recentSongs": [
+    {
+      "id": "JdJ_osp0",
+      "name": "Houdini",
+      "artist": "Dua Lipa",
+      "selectedAt": "2026-12-07T03:42:51.196Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "KPUyEuLS",
       "name": "Shararat",
