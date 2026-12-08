@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:51:01.642Z",
+  "updatedAt": "2026-12-08T03:42:20.736Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -156,9 +156,18 @@
     "QbnFCsec",
     "KPUyEuLS",
     "JdJ_osp0",
-    "KxmQzjxo"
+    "KxmQzjxo",
+    "ygHgWFGP"
   ],
   "recentSongs": [
+    {
+      "id": "ygHgWFGP",
+      "name": "Despacito",
+      "artist": "Luis Fonsi, Daddy Yankee",
+      "selectedAt": "2026-12-08T03:42:20.736Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "KxmQzjxo",
       "name": "Old Town Road",
