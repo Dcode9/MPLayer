@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:42:05.329Z",
+  "updatedAt": "2026-12-11T15:38:21.836Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -163,9 +163,18 @@
     "su31HzYo",
     "sV2Cuese",
     "a782ndqh",
-    "GWR3s8Wx"
+    "GWR3s8Wx",
+    "goiYrrSu"
   ],
   "recentSongs": [
+    {
+      "id": "goiYrrSu",
+      "name": "Beautiful Things",
+      "artist": "Benson Boone",
+      "selectedAt": "2026-12-11T15:38:21.836Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "GWR3s8Wx",
       "name": "Risk It All",
