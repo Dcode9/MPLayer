@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:38:21.836Z",
+  "updatedAt": "2026-12-12T03:43:03.157Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -164,9 +164,18 @@
     "sV2Cuese",
     "a782ndqh",
     "GWR3s8Wx",
-    "goiYrrSu"
+    "goiYrrSu",
+    "_3pNmLZN"
   ],
   "recentSongs": [
+    {
+      "id": "_3pNmLZN",
+      "name": "CAN'T STOP THE FEELING! (from DreamWorks Animation's \"TROLLS\")",
+      "artist": "Justin Timberlake",
+      "selectedAt": "2026-12-12T03:43:03.157Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "goiYrrSu",
       "name": "Beautiful Things",
