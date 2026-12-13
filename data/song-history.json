@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:35:36.908Z",
+  "updatedAt": "2026-12-13T03:43:13.707Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -166,9 +166,18 @@
     "GWR3s8Wx",
     "goiYrrSu",
     "_3pNmLZN",
-    "OtKh5C06"
+    "OtKh5C06",
+    "9xnr1G5u"
   ],
   "recentSongs": [
+    {
+      "id": "9xnr1G5u",
+      "name": "Kala Chashma",
+      "artist": "Amar Arshi, Badshah, Neha Kakkar",
+      "selectedAt": "2026-12-13T03:43:13.707Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "OtKh5C06",
       "name": "Bekhayali",
