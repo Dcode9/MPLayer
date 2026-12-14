@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:35:05.417Z",
+  "updatedAt": "2026-12-14T03:42:56.192Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -168,9 +168,18 @@
     "_3pNmLZN",
     "OtKh5C06",
     "9xnr1G5u",
-    "XMtcpV85"
+    "XMtcpV85",
+    "lWVbxiH_"
   ],
   "recentSongs": [
+    {
+      "id": "lWVbxiH_",
+      "name": "See You Again (feat. Charlie Puth)",
+      "artist": "Wiz Khalifa",
+      "selectedAt": "2026-12-14T03:42:56.192Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "XMtcpV85",
       "name": "Sheesha (Aakhya Mai Aakh Ghali Jo Bairan)",
