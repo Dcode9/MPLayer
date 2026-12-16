@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:42:21.282Z",
+  "updatedAt": "2026-12-16T15:39:07.698Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -173,9 +173,18 @@
     "8fPg_mQR",
     "TX73Q0ZS",
     "o6HHIkor",
-    "NCUGpKOW"
+    "NCUGpKOW",
+    "3g5G9QTu"
   ],
   "recentSongs": [
+    {
+      "id": "3g5G9QTu",
+      "name": "Demons",
+      "artist": "Imagine Dragons",
+      "selectedAt": "2026-12-16T15:39:07.698Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "NCUGpKOW",
       "name": "Jhoome Jo Pathaan",
