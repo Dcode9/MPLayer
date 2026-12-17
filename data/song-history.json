@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:39:07.698Z",
+  "updatedAt": "2026-12-17T03:42:35.236Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -174,9 +174,18 @@
     "TX73Q0ZS",
     "o6HHIkor",
     "NCUGpKOW",
-    "3g5G9QTu"
+    "3g5G9QTu",
+    "n9r21o3Y"
   ],
   "recentSongs": [
+    {
+      "id": "n9r21o3Y",
+      "name": "Bad Romance",
+      "artist": "Lady Gaga",
+      "selectedAt": "2026-12-17T03:42:35.236Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "3g5G9QTu",
       "name": "Demons",
