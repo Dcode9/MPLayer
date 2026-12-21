@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:36:16.710Z",
+  "updatedAt": "2026-12-21T03:42:34.163Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -182,9 +182,18 @@
     "tZ0n_kWM",
     "h6u1E1_R",
     "jx2G3Mjl",
-    "jDIdaYzX"
+    "jDIdaYzX",
+    "n1Zaxmbq"
   ],
   "recentSongs": [
+    {
+      "id": "n1Zaxmbq",
+      "name": "Last Christmas",
+      "artist": "Wham!",
+      "selectedAt": "2026-12-21T03:42:34.163Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "jDIdaYzX",
       "name": "Die With A Smile",
