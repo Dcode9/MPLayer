@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:42:34.163Z",
+  "updatedAt": "2026-12-21T16:02:28.296Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -183,9 +183,18 @@
     "h6u1E1_R",
     "jx2G3Mjl",
     "jDIdaYzX",
-    "n1Zaxmbq"
+    "n1Zaxmbq",
+    "kEKpeoD8"
   ],
   "recentSongs": [
+    {
+      "id": "kEKpeoD8",
+      "name": "Señorita",
+      "artist": "Shawn Mendes, Camila Cabello",
+      "selectedAt": "2026-12-21T16:02:28.296Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "n1Zaxmbq",
       "name": "Last Christmas",
