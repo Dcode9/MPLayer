@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:02:28.296Z",
+  "updatedAt": "2026-12-22T03:43:30.156Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -184,9 +184,18 @@
     "jx2G3Mjl",
     "jDIdaYzX",
     "n1Zaxmbq",
-    "kEKpeoD8"
+    "kEKpeoD8",
+    "-RWAZc5D"
   ],
   "recentSongs": [
+    {
+      "id": "-RWAZc5D",
+      "name": "Memories",
+      "artist": "Maroon 5",
+      "selectedAt": "2026-12-22T03:43:30.156Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "kEKpeoD8",
       "name": "Señorita",
