@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:41:54.025Z",
+  "updatedAt": "2026-12-24T03:42:37.940Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -188,9 +188,18 @@
     "-RWAZc5D",
     "mHdeoOP-",
     "LXTWWvvX",
-    "KR1u8eUI"
+    "KR1u8eUI",
+    "VuWIzpSf"
   ],
   "recentSongs": [
+    {
+      "id": "VuWIzpSf",
+      "name": "Shape of You",
+      "artist": "Ed Sheeran",
+      "selectedAt": "2026-12-24T03:42:37.940Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "KR1u8eUI",
       "name": "Main Hoon Hero Tera (Armaan Malik Version)",
