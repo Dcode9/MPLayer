@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:47:33.780Z",
+  "updatedAt": "2026-12-25T03:42:12.810Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -190,9 +190,18 @@
     "LXTWWvvX",
     "KR1u8eUI",
     "VuWIzpSf",
-    "IsnZmZ7h"
+    "IsnZmZ7h",
+    "ouHaytsl"
   ],
   "recentSongs": [
+    {
+      "id": "ouHaytsl",
+      "name": "TEYI",
+      "artist": "Ritviz",
+      "selectedAt": "2026-12-25T03:42:12.810Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "IsnZmZ7h",
       "name": "O Sajna",
