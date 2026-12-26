@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:42:49.592Z",
+  "updatedAt": "2026-12-26T03:43:05.595Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -192,9 +192,18 @@
     "VuWIzpSf",
     "IsnZmZ7h",
     "ouHaytsl",
-    "8iNnszW5"
+    "8iNnszW5",
+    "XaFAVKX2"
   ],
   "recentSongs": [
+    {
+      "id": "XaFAVKX2",
+      "name": "Save Your Tears",
+      "artist": "The Weeknd",
+      "selectedAt": "2026-12-26T03:43:05.595Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "8iNnszW5",
       "name": "Phir Bhi Tumko Chaahunga",
