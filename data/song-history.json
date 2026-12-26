@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:43:05.595Z",
+  "updatedAt": "2026-12-26T15:37:00.237Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -193,9 +193,18 @@
     "IsnZmZ7h",
     "ouHaytsl",
     "8iNnszW5",
-    "XaFAVKX2"
+    "XaFAVKX2",
+    "SvJpIrT9"
   ],
   "recentSongs": [
+    {
+      "id": "SvJpIrT9",
+      "name": "Ve Maahi",
+      "artist": "Arijit Singh, Asees Kaur",
+      "selectedAt": "2026-12-26T15:37:00.237Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "XaFAVKX2",
       "name": "Save Your Tears",
