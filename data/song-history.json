@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:37:00.237Z",
+  "updatedAt": "2026-12-27T03:42:40.574Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -194,9 +194,18 @@
     "ouHaytsl",
     "8iNnszW5",
     "XaFAVKX2",
-    "SvJpIrT9"
+    "SvJpIrT9",
+    "H5oMw7k0"
   ],
   "recentSongs": [
+    {
+      "id": "H5oMw7k0",
+      "name": "Shallow",
+      "artist": "Lady Gaga, Bradley Cooper",
+      "selectedAt": "2026-12-27T03:42:40.574Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "SvJpIrT9",
       "name": "Ve Maahi",
