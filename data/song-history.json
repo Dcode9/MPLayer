@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:39:23.626Z",
+  "updatedAt": "2026-12-28T03:42:30.064Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -196,9 +196,18 @@
     "XaFAVKX2",
     "SvJpIrT9",
     "H5oMw7k0",
-    "g9LAjIvB"
+    "g9LAjIvB",
+    "TY9AiNdp"
   ],
   "recentSongs": [
+    {
+      "id": "TY9AiNdp",
+      "name": "God's Plan",
+      "artist": "Drake",
+      "selectedAt": "2026-12-28T03:42:30.064Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "g9LAjIvB",
       "name": "Bad Habits",
