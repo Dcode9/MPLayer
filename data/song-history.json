@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:42:31.623Z",
+  "updatedAt": "2026-12-29T15:41:40.115Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -199,9 +199,18 @@
     "g9LAjIvB",
     "TY9AiNdp",
     "L5ZBgl5T",
-    "7-80uT2b"
+    "7-80uT2b",
+    "zikdtWU6"
   ],
   "recentSongs": [
+    {
+      "id": "zikdtWU6",
+      "name": "Thunder",
+      "artist": "Imagine Dragons",
+      "selectedAt": "2026-12-29T15:41:40.115Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "7-80uT2b",
       "name": "Kabhi Jo Baadal Barse",
