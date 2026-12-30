@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:41:40.115Z",
+  "updatedAt": "2026-12-30T03:42:46.465Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -200,9 +200,18 @@
     "TY9AiNdp",
     "L5ZBgl5T",
     "7-80uT2b",
-    "zikdtWU6"
+    "zikdtWU6",
+    "4dEOll-0"
   ],
   "recentSongs": [
+    {
+      "id": "4dEOll-0",
+      "name": "Easy On Me",
+      "artist": "Adele",
+      "selectedAt": "2026-12-30T03:42:46.465Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "zikdtWU6",
       "name": "Thunder",
