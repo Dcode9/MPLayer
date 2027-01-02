@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:47:40.764Z",
+  "updatedAt": "2027-01-02T03:42:56.538Z",
   "seenSongIds": [
     "Q6l0a09y",
     "Vq112z6X",
@@ -206,9 +206,18 @@
     "14f5-oC_",
     "j3CzlDi_",
     "viCzovX9",
-    "dQFyw-Kx"
+    "dQFyw-Kx",
+    "Lm5aiJdI"
   ],
   "recentSongs": [
+    {
+      "id": "Lm5aiJdI",
+      "name": "vampire",
+      "artist": "Olivia Rodrigo",
+      "selectedAt": "2027-01-02T03:42:56.538Z",
+      "mode": "query",
+      "query": null
+    },
     {
       "id": "dQFyw-Kx",
       "name": "Flowers",
